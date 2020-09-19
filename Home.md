@@ -9,7 +9,7 @@ As of 09/19/20, it accepts the following commands:
 
 * `!follow [mappername]` Allows the user to follow a specified mapper.
 
-* `!unfollow` [mappername]: Allows the user to unfollow a specified mapper.
+* `!unfollow [mappername]`: Allows the user to unfollow a specified mapper.
 
 * `!following`: Displays a list of mappers the user is currently following.
 

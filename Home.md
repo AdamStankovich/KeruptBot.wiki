@@ -12,11 +12,12 @@ As of 09/19/20, it accepts the following commands:
 
 * `!unfollow [mappername]`: Allows the user to unfollow a specified mapper.
 
-![unfollow](https://i.gyazo.com/ab20ab7018dbe2544de9c0ba22ee4b99.png)
+![unfollow](https://cdn.discordapp.com/attachments/259821363747880972/757568712927739914/unknown.png)
 
 * `!following`: Displays a list of mappers the user is currently following.
 
 ![following](https://cdn.discordapp.com/attachments/259821363747880972/757564903941734420/unknown.png)
 
 * `!newmaps`: Sends the user a list of (pending or WIP) beatmaps that have been uploaded within the last 28 days by mappers they are following.
+
 ![newmaps](https://cdn.discordapp.com/attachments/259821363747880972/757566591981453313/unknown.png)

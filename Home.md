@@ -21,3 +21,4 @@ As of 09/19/20, it accepts the following commands:
 * `!newmaps`: Sends the user a list of (pending or WIP) beatmaps that have been uploaded within the last 28 days by mappers they are following.
 
 ![newmaps](https://cdn.discordapp.com/attachments/259821363747880972/757566591981453313/unknown.png)
+![newmaps2](https://cdn.discordapp.com/attachments/259821363747880972/757569851760836628/unknown.png)
